@@ -1,5 +1,3 @@
-# Grid
-
 Chisel draws its own grid in the scene view, and snaps to it (see [[Snapping]]).
 
 - Show or hide it with **Shift+G**.

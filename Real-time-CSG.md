@@ -1,14 +1,14 @@
-Chisel builds your level out of **brushes**: convex shapes that are added to, or removed from, the level. Its Constructive Solid Geometry (CSG) algorithm turns them into the meshes your level is made of while you edit, so what you see in the scene view is always the finished result.
+In Chisel you build your level out of simple shapes (**brushes**) that you add to, or cut out of, the level. Chisel turns them into the finished level while you work: what you see in the scene view is always the end result, and you can keep changing any shape at any time.
 
-- Only the brushes an edit touches, and the brushes they touch, are rebuilt.
-- The output is ordinary Unity meshes: MeshRenderers to draw with and MeshColliders to collide with. It works with Unity's lightmapping, occlusion culling and navigation meshes.
-- The generated meshes are kept under the model's **<[generated]>** GameObject.
-- The CSG is exact: brush planes are snapped once, every vertex is where planes intersect, and the meshes are made from those exact points, so touching and overlapping brushes meet without cracks.
+- Edits show up straight away, even in large levels: only the part of the level you changed is rebuilt.
+- The result is ordinary Unity meshes and colliders, so it works with Unity's lighting (lightmaps), occlusion culling and navigation.
+- You never edit the generated meshes yourself; they are kept under the model's **<[generated]>** GameObject.
+- Shapes that touch or overlap meet exactly, without gaps or cracks.
 
 ## Models
 
-At the root of your hierarchy is a **Chisel Model**. A model holds all the meshes generated from the brushes and generators under it. A model is created for you when you create your first brush or generator, and new ones go into the active model.
+At the root of your hierarchy is a **Chisel Model**. A model turns the brushes and generators under it into the level's meshes and colliders. A model is created for you when you create your first brush or generator, and new ones go into the active model.
 
-![Model](https://github.com/RadicalCSG/com.chisel/raw/main/Documentation~/Images/hierarchy_model.png)
+![Model](https://raw.githubusercontent.com/wiki/RadicalCSG/com.chisel/images/hierarchy_model.png)
 
 See also [[Operations]], [[Generators]] and [[Chunking]].

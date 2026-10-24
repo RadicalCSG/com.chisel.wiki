@@ -1,5 +1,3 @@
-# Hotspot Mapping
-
 Hotspot mapping gives surfaces their texture coordinates from a **layout**: the texture divided into tiles (a trim sheet or a hotspot texture). Every surface takes the tile that fits it best, so a texture made for it is laid on without placing any UVs by hand.
 
 ## Setting it up
@@ -14,10 +12,10 @@ Hotspot mapping gives surfaces their texture coordinates from a **layout**: the 
 
 ## How surfaces are mapped
 
-- Matching is **live**: every surface with the material is mapped as soon as the layout or the brushes change, and a surface keeps its tile while it still fits.
-- It works on the **visible CSG output**, not on the brush faces.
-- Tiles can have **borders** (which stay unstretched while the middle stretches or repeats) and can **repeat**.
-- Shaped tiles (triangles, polygons, tiles with holes) are supported, and keep the texture's up.
+- It is **live**: every surface with the material is mapped as soon as you change the layout or the shapes, and a surface keeps its tile while it still fits.
+- It maps what you actually see: the surfaces left after shapes are added and cut away.
+- Tiles can have **borders** that keep their size while the middle stretches or repeats, and tiles can **repeat**.
+- Tiles don't have to be rectangles: triangles, other shapes and tiles with holes work too, and the texture keeps its up direction.
 - Round surfaces are mapped too, and a material can have variants with other tiles.
 
 ## Per surface

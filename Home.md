@@ -1,8 +1,6 @@
-# Chisel
-
 Chisel is an extension for **Unity** for rapid, iterative, **non destructive** level editing, built on real-time Constructive Solid Geometry (CSG).
 
-![Example](https://github.com/RadicalCSG/com.chisel/raw/main/Documentation~/Images/chisel_example.png)
+![Example](https://raw.githubusercontent.com/wiki/RadicalCSG/com.chisel/images/chisel_example.png)
 
 - [Installation](https://github.com/RadicalCSG/com.chisel/blob/main/INSTALLATION.md)
 - [Getting started](https://github.com/RadicalCSG/com.chisel/blob/main/GETTING_STARTED.md)

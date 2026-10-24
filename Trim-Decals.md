@@ -1,5 +1,3 @@
-# Trim Decals
-
 A trim decal lies on the **edge between two surfaces**: the lower half of its image on the first surface and the upper half on the second, like a trim along the corner between a wall and a floor. It follows the edge when either brush changes.
 
 Set the decal's **Shape** to **Trim**.

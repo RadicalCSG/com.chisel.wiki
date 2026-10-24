@@ -15,13 +15,13 @@ Generators create brushes for you and keep the context of what you are making: a
 
 ![Stairs generator](https://raw.githubusercontent.com/wiki/RadicalCSG/com.chisel/images/stairs_generator.gif)
 
-Create them with the create tool; its tool window shows in the bottom right of the scene view.
+Draw them with the create tool in the scene view's tool bar: pick a shape, then click and drag on the grid or on a surface. The create tool draws boxes, cylinders, capsules, hemispheres, spheres, linear and spiral stairs, and free drawn shapes; every generator can also be created with **GameObject > Chisel > Create Generators**.
 
 ![Create tool](https://raw.githubusercontent.com/wiki/RadicalCSG/com.chisel/images/select_create_tool.gif)
 
 ## Converting to brushes
 
-A generator can be converted to plain brushes with the button in its options. Brushes are the simplest shapes: you edit them by moving, adding and removing their corners, edges and faces. A converted generator can't be turned back into a generator.
+A generator can be turned into plain brushes with the **Convert to Brush** (or **Convert to Brushes**) button in its inspector. Brushes are the simplest shapes: you edit them by moving, adding and removing their corners, edges and faces. A converted generator can't be turned back into a generator.
 
 ![Convert to brush](https://raw.githubusercontent.com/wiki/RadicalCSG/com.chisel/images/convert_to_brush.png)
 

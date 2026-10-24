@@ -1,5 +1,3 @@
-# Operations
-
 Every brush, generator and composite has an **operation** that says what it does to the geometry before it in the hierarchy:
 
 | Operation | What it does |

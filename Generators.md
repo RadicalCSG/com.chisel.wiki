@@ -1,5 +1,3 @@
-# Generators
-
 Generators create brushes for you and keep the context of what you are making: a staircase stays a staircase you edit by its step height and depth, instead of a pile of separate brushes.
 
 - Box

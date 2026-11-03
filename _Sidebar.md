@@ -20,6 +20,8 @@
 - [[Hotspot Mapping]]
 - [[Decals]]
 - [[Trim Decals]]
+- [[Vertex Painting]]
+- [[Displacement Painting]]
 
 **Output**
 - [[Chunking]]

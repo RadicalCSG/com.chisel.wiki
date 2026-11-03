@@ -28,6 +28,8 @@ Chisel is an extension for **Unity** for rapid, iterative, **non destructive** l
 - [[Hotspot Mapping]]
 - [[Decals]]
 - [[Trim Decals]]
+- [[Vertex Painting]]
+- [[Displacement Painting]]
 
 **Output**
 - [[Chunking]]
